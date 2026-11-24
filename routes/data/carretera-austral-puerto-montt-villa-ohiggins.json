@@ -1,0 +1,69 @@
+{
+ "slug": "carretera-austral-puerto-montt-villa-ohiggins",
+ "name": "Carretera Austral (Ruta 7) by Bike – Puerto Montt to Villa O'Higgins",
+ "short": "Carretera Austral",
+ "start": "Puerto Montt, Chile",
+ "end": "Villa O'Higgins, Chile",
+ "countries": [
+  "Chile"
+ ],
+ "distance_km": 1240,
+ "distance_note": "about 1,240 km (770 mi); cycling GPS tracks range from roughly 1,190 to 1,230 km depending on variants",
+ "elevation_gain_m": 12838,
+ "surface_mix": {
+  "asphalt": 60,
+  "gravel": 40,
+  "technical": 0
+ },
+ "surface_is_estimate": true,
+ "summary": "Chile's Ruta 7 runs south through Patagonian fjords, rainforest, glaciers and big lakes to the dead-end village of Villa O'Higgins. It's roughly 60% paved, with the wilder gravel mostly in the south, and needs a few ferry hops.",
+ "facts": [
+  "The Carretera Austral (CH-7, 'Southern Way') runs about 1,240 km from Puerto Montt to Villa O'Higgins through rural Patagonia (Wikipedia).",
+  "The last 100 km to Villa O'Higgins only opened in 2000 (Wikipedia). Another source says construction began in 1976 under Pinochet and was completed in 2003 (Bicycle Patagonia).",
+  "One guide puts the surface at roughly 60% asphalt and 40% gravel. Other sources say half or two-thirds is paved, so the split varies by source and year as paving continues (Epic Road Rides, Komoot, Outdooractive).",
+  "The northern half (Puerto Montt to Coyhaique, about 600 km) is mostly asphalt with some gravel. The southern half (Coyhaique to Villa O'Higgins, about 600 km) is mainly gravel with longer gaps between towns (Epic Road Rides).",
+  "A GPS route listing gives 1,227 km with about 12,838 m of ascent and a high point of 1,110 m. It follows the X-50 road near Coyhaique, because the original Route 7 there is in poor condition for cyclists (Outdooractive).",
+  "A free ferry crosses Mitchell Fjord from Puerto Yungay to Río Bravo, extending the road south to Villa O'Higgins (Epic Road Rides, Bicycle Patagonia)."
+ ],
+ "notes": [
+  "Season and weather: summer (December to early March) is the riding window, and January and February are the best months. The south is cold, windy and rainy even in summer, and Caleta Tortel is one of the rainiest places on Earth. Many services close in the off-season.",
+  "Bike choice: a mountain bike or gravel bike suits this route, and a mountain bike is better for the loose gravel in the south. Road bikes are not recommended. Carry spare tyres and tubes.",
+  "Villa O'Higgins is a dead end for the road. Onward travel to El Chaltén in Argentina means more ferries and a hike-a-bike border crossing."
+ ],
+ "days_hint": "Komoot splits it into 14 stages. One rider took almost a month with plenty of rest days.",
+ "sources": [
+  {
+   "title": "Carretera Austral – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carretera_Austral"
+  },
+  {
+   "title": "Guide to cycling the Carretera Austral – Epic Road Rides",
+   "url": "https://epicroadrides.com/cycling-blog/cycling-the-carretera-austral-chile/"
+  },
+  {
+   "title": "Carretera Austral - Route 7 – Outdooractive",
+   "url": "https://www.outdooractive.com/en/route/gravel-bike/chile/carretera-austral-route-7/801685389/"
+  },
+  {
+   "title": "Pedalling to the end of the world – the Carretera Austral by bike – Komoot",
+   "url": "https://www.komoot.com/collection/2380630/pedalling-to-the-end-of-the-world-the-carretera-austral-by-bike"
+  }
+ ],
+ "waypoints": [
+  "Puerto Montt, Chile",
+  "Puerto Varas, Chile",
+  "Caleta La Arena, Chile",
+  "Hornopirén, Chile",
+  "Caleta Gonzalo, Chile",
+  "Chaitén, Chile",
+  "Puyuhuapi, Chile",
+  "La Junta, Chile",
+  "Coyhaique, Chile",
+  "Villa Cerro Castillo, Chile",
+  "Puerto Río Tranquilo, Chile",
+  "Cochrane, Chile",
+  "Caleta Tortel, Chile",
+  "Puerto Yungay, Chile",
+  "Villa O'Higgins, Chile"
+ ]
+}
