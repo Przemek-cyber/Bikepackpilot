@@ -1,0 +1,63 @@
+{
+ "slug": "iceland-ring-road-route-1",
+ "name": "Iceland Ring Road (Route 1) by Bike",
+ "short": "Iceland Ring Road",
+ "start": "Reykjavík",
+ "end": "Reykjavík",
+ "countries": [
+  "Iceland"
+ ],
+ "distance_km": 1320,
+ "distance_note": "about 1,300 km (sources give 1,309 to 1,332 km, plus detours)",
+ "elevation_gain_m": null,
+ "surface_mix": {
+  "asphalt": 98,
+  "gravel": 2,
+  "technical": 0
+ },
+ "surface_is_estimate": true,
+ "summary": "Iceland's Route 1 loops the whole island past waterfalls, glaciers, fjords and volcanic landscapes. It's a paved classic, but wind, weather and tunnel bans need planning.",
+ "facts": [
+  "Route 1 circles the whole country. Wikipedia gives its length as 1,322 km on one page and 1,309 km on another, and calls it the longest ring road in Europe.",
+  "Guide to Iceland puts the loop at about 1,332 km and says most cyclists take 10 to 14 days. Another page on the same site says 14 to 18 days, depending on pace.",
+  "The 7.4 km Vaðlaheiði tunnel near Akureyri shortened the road by 16 km. The Hvalfjörður tunnel opened in 1998 and bypassed the old fjord road, Route 47.",
+  "Cycling on national highways is allowed but discouraged on busy two-lane roads. Touring notes say the western half, Reykjavík to Akureyri, is busier, while the east is quieter."
+ ],
+ "notes": [
+  "Wind and rain are the main challenge: expect cool temperatures, steady wind and occasional rain, especially near the coast. Riders' reports say headwinds can be tough, so check the forecast and pack good waterproofs.",
+  "Plan around the two tunnel bans (Hvalfjörður near Reykjavík and Vaðlaheiði near Akureyri). Buses may carry bikes only if there is space, and some run once a day, so arrange lifts or detours ahead.",
+  "Services are thin in places, especially in the East Fjords where they cluster in small fishing villages. Akureyri is a key spot for resupply and bike repairs, so carry spare food and kit."
+ ],
+ "days_hint": "Most cyclists take 10 to 14 days; strong riders with little sightseeing can do it in about 8.",
+ "sources": [
+  {
+   "title": "Route 1 (Iceland) – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Route_1_(Iceland)"
+  },
+  {
+   "title": "Cycling in Iceland – Guide to Iceland",
+   "url": "https://guidetoiceland.is/best-of-iceland/cycling-around-icelands-ring-road"
+  },
+  {
+   "title": "Cycling the Ring Road: Two-Wheeled Iceland – Atlas Iceland",
+   "url": "https://www.atlasiceland.com/guides/cycling-the-ring-road-two-wheeled-iceland"
+  },
+  {
+   "title": "Touring Notes: Iceland – Masterlyinactivity",
+   "url": "https://www.masterlyinactivity.com/ivan/iceland.html"
+  }
+ ],
+ "waypoints": [
+  "Reykjavík, Iceland",
+  "Borgarnes, Iceland",
+  "Blönduós, Iceland",
+  "Akureyri, Iceland",
+  "Egilsstaðir, Iceland",
+  "Djúpivogur, Iceland",
+  "Höfn, Iceland",
+  "Jökulsárlón, Iceland",
+  "Skógar, Iceland",
+  "Selfoss, Iceland",
+  "Reykjavík, Iceland"
+ ]
+}
