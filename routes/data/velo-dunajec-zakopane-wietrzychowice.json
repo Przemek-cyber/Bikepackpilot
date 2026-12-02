@@ -1,0 +1,67 @@
+{
+ "slug": "velo-dunajec-zakopane-wietrzychowice",
+ "name": "Velo Dunajec – Zakopane to Wietrzychowice",
+ "short": "Velo Dunajec",
+ "start": "Zakopane (railway station), Poland",
+ "end": "Wietrzychowice, Poland",
+ "countries": [
+  "Poland"
+ ],
+ "distance_km": 237,
+ "distance_note": "about 237 km (official length; GPS tracks vary between roughly 230 and 240 km)",
+ "elevation_gain_m": 1500,
+ "surface_mix": {
+  "asphalt": 85,
+  "gravel": 13,
+  "technical": 2
+ },
+ "surface_is_estimate": true,
+ "summary": "A mostly paved, river-following route in southern Poland. It runs from Zakopane in the Tatras, past Lake Czorsztyn and through the Pieniny gorge, to where the Dunajec meets the Vistula.",
+ "facts": [
+  "The official length is 237 km, from Zakopane railway station to Wietrzychowice, north of Tarnów, where the Dunajec flows into the Vistula.",
+  "The route passes between several mountain ranges: the Tatras, Gubałówka Foothills, Gorce, Spisz, Pieniny, Beskid Sądecki, Beskid Wyspowy and the Rożnów Foothills, before reaching the flat Tarnów area.",
+  "It is built mainly on separated asphalt cycle paths, with quiet local roads and several cycling bridges.",
+  "Typical highlights include Niedzica and Czorsztyn castles, the Dunajec Gorge in Pieniny National Park, Stary Sącz, Nowy Sącz, Lake Rożnów and Tarnów."
+ ],
+ "notes": [
+  "Climbing is concentrated in a few spots: of the four main climbs, three (Dąbrowa, Rożnów and Tropie) lie between Nowy Sącz and Tarnów, and the fourth is at Falsztyn by Lake Czorsztyn. This makes Nowy Sącz–Tarnów the hardest stretch.",
+  "Services are good in the mountains and bigger towns: Zakopane, Nowy Targ, Nowy Sącz, Tarnów and Szczawnica have plenty of accommodation, and there are campsites near Lake Czorsztyn, Krościenko nad Dunajcem and Zakliczyn.",
+  "Trains make it easy to shorten the ride, with stations at Zakopane, Nowy Targ, Nowy Sącz, Stary Sącz and Tarnów Mościce. Many riders finish in Tarnów, about 30 km before the official end, because transport is better.",
+  "Some sections were still being developed or upgraded according to local sources, so check the latest VisitMalopolska maps and GPX before you go."
+ ],
+ "days_hint": "4 days (suggested stages: Zakopane–Niedzica ~60 km, Niedzica–Nowy Sącz ~75 km, Nowy Sącz–Tarnów ~75 km, Tarnów–Wietrzychowice ~30 km)",
+ "sources": [
+  {
+   "title": "VeloDunajec - VisitMalopolska",
+   "url": "https://narowery.visitmalopolska.pl/velodunajec"
+  },
+  {
+   "title": "Velo Dunajec - the most beautiful cycling route in Poland? (Extrawheel)",
+   "url": "https://extrawheel.com/velo-dunajec-the-most-beautiful-cycling-route-in-poland/"
+  },
+  {
+   "title": "VeloDunajec - Poland on Bike",
+   "url": "https://polandonbike.com/velo-dunajec/"
+  },
+  {
+   "title": "Velo Dunajec in Małopolska (Cycling Thread)",
+   "url": "https://www.cyclingthread.com/velo-dunajec-in-malopolska-most-beautiful-cycle-route-in-poland"
+  }
+ ],
+ "waypoints": [
+  "Zakopane, Poland",
+  "Poronin, Poland",
+  "Biały Dunajec, Poland",
+  "Nowy Targ, Poland",
+  "Dębno, Poland",
+  "Niedzica, Poland",
+  "Krościenko nad Dunajcem, Poland",
+  "Szczawnica, Poland",
+  "Stary Sącz, Poland",
+  "Nowy Sącz, Poland",
+  "Rożnów, Poland",
+  "Zakliczyn, Poland",
+  "Tarnów, Poland",
+  "Wietrzychowice, Poland"
+ ]
+}
