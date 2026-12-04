@@ -20,3 +20,4 @@
 - [Tour Divide – Great Divide Mountain Bike Route](https://bikepackpilot.com/routes/tour-divide-great-divide-route/): 4,425 km, Banff, Alberta, Canada → Antelope Wells, New Mexico, USA
 - [Trans-Dolomiti Bikepacking Loop](https://bikepackpilot.com/routes/trans-dolomiti-bikepacking-loop/): 262 km, Brixen (Bressanone), Italy → Brixen (Bressanone), Italy
 - [Velo Dunajec – Zakopane to Wietrzychowice](https://bikepackpilot.com/routes/velo-dunajec-zakopane-wietrzychowice/): 237 km, Zakopane (railway station), Poland → Wietrzychowice, Poland
+- [Wiślana Trasa Rowerowa (Vistula Cycle Route)](https://bikepackpilot.com/routes/wislana-trasa-rowerowa-vistula-cycle-route/): 1,200 km, Wisła (Wisła Uzdrowisko railway station), Poland → Gdańsk (Sobieszewo Island, Vistula mouth), Poland

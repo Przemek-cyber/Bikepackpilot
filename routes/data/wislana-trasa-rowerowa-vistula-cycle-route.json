@@ -1,0 +1,68 @@
+{
+ "slug": "wislana-trasa-rowerowa-vistula-cycle-route",
+ "name": "Wiślana Trasa Rowerowa (Vistula Cycle Route)",
+ "short": "Vistula Cycle Route",
+ "start": "Wisła (Wisła Uzdrowisko railway station), Poland",
+ "end": "Gdańsk (Sobieszewo Island, Vistula mouth), Poland",
+ "countries": [
+  "Poland"
+ ],
+ "distance_km": 1200,
+ "distance_note": "planned length of about 1,200 km (only partly completed and signed)",
+ "elevation_gain_m": null,
+ "surface_mix": {
+  "asphalt": 70,
+  "gravel": 25,
+  "technical": 5
+ },
+ "surface_is_estimate": true,
+ "summary": "A partly finished route following Poland's longest river from the Silesian Beskids to the Baltic Sea at Gdańsk. It is planned at about 1,200 km, with sections signed in several regions.",
+ "facts": [
+  "The Wiślana Trasa Rowerowa (WTR) is a partly completed long-distance cycle route planned to run along the Vistula, Poland's longest river, from the Silesian Beskids to the Baltic Sea, with a planned length of about 1,200 km.",
+  "A letter of intent for the national tourism product 'Wiślana Trasa Rowerowa Beskidy – Morze Bałtyckie' was signed on 20 May 2009.",
+  "The Silesian section runs about 79 km from Wisła Uzdrowisko railway station to Dankowice village on the Lesser Poland border, via Ustroń, Skoczów, Drogomyśl, Chybie and Czechowice-Dziedzice.",
+  "In Kuyavian-Pomeranian Voivodeship the route runs on both banks of the Vistula: 212 km on the right bank and 238 km on the left bank.",
+  "In Pomerania the route is close to 300 km and shares sections with EuroVelo 9; the Sobieszewo Island section in Gdańsk was completed in October 2021."
+ ],
+ "notes": [
+  "Because the route is only partly finished, expect gaps in signage in some regions. Download a GPX track and check the current state of each section before you go.",
+  "It does not always hug the river. It uses flood-embankment crests, dedicated cycle paths and local roads, with some gravel and dirt stretches, so a trekking, cross or gravel bike works well.",
+  "The Silesian section is best ridden downstream (Wisła to Dankowice) with the river, and starts at a railway station, which makes arriving by train easy."
+ ],
+ "days_hint": null,
+ "sources": [
+  {
+   "title": "Vistula Cycle Route – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vistula_Cycle_Route"
+  },
+  {
+   "title": "Wiślana Trasa Rowerowa – Velomapa",
+   "url": "https://velomapa.pl/szlaki/regiony/wislana-trasa-rowerowa"
+  },
+  {
+   "title": "Wiślana Trasa Rowerowa / EuroVelo 9 – Pomorskie Travel",
+   "url": "https://pomorskie.travel/en/articles/bike-articles/vistula-bicycle-route-eurovelo-9-vistula-bicycle-route/"
+  },
+  {
+   "title": "Wiślana Trasa Rowerowa – Śląskie Travel",
+   "url": "https://www.slaskie.travel/route/1011370/wislana-trasa-rowerowa"
+  }
+ ],
+ "waypoints": [
+  "Wisła, Poland",
+  "Ustroń, Poland",
+  "Skoczów, Poland",
+  "Drogomyśl, Poland",
+  "Chybie, Poland",
+  "Czechowice-Dziedzice, Poland",
+  "Dankowice, Poland",
+  "Kraków, Poland",
+  "Warszawa, Poland",
+  "Włocławek, Poland",
+  "Toruń, Poland",
+  "Grudziądz, Poland",
+  "Kwidzyn, Poland",
+  "Tczew, Poland",
+  "Gdańsk, Poland"
+ ]
+}
